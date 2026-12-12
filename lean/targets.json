@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-005453-BDF0-WhiteRegionOrderingOfMutuallyUnbiasedQubitObservables",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $t,\\theta$ be real with $1/\\sqrt{2}<t\\le 1$ and $0\\le\\theta\\le\\pi/2$. For the standard axes $\\mathbf x,\\mathbf y,\\mathbf z$ of $\\mathbb{R}^3$, consider the pairs\n$$\nA=(A^{\\mathbf x},A^{\\mathbf y}),\\qquad\nB_t(\\theta)=\\bigl(A^{t\\mathbf x},A^{t(\\mathbf y\\cos\\theta+\\mathbf z\\sin\\theta)}\\bigr).\n$$\n\nA parameter pair is in the white region of Figure Four when it lies outside the blue region, so that\n$$\n\\cos\\theta < \\frac{1}{t}-1+\\sqrt{2-\\frac{1}{t^2}}.\n$$\nand the central plane test gives no counterexample. In terms of the unit normal $n=(n_x,n_y,n_z)$ to a plane through the center of the Bloch ball, set $d(n)=1-n_y^2-n_z^2$. The latter condition is that for every such unit normal,\n$$\n\\frac{2}{n_y^2+1}-1\\le d(n)\n\\quad\\Longrightarrow\\quad\n\\frac{2}{t^2(n_y\\cos\\theta+n_z\\sin\\theta)^2+1}-\\frac{1}{t^2}\\le d(n).\n$$\nThe two weak inequalities express compatibility of $A$ and $B_t(\\theta)$, respectively, on the states of the corresponding central Bloch disk.\n\nThe conjecture asserts that for every parameter pair in this white region, $B_t(\\theta)\\preceq_{\\mathrm{inc}} A$. In full, for every set $S_0$ of qubit states, if $A$ is $S_0$-compatible, then $B_t(\\theta)$ is $S_0$-compatible.",
+          "title": "The white region conjecture for the operational ordering of mutually unbiased qubit observables",
+          "value": "A proof would establish that, for this family of mutually unbiased qubit observables, the central plane tests suffice to decide the ordering throughout the parameter domain."
+        },
+        "zh": {
+          "statement": "设实数 $t,\\theta$ 满足 $1/\\sqrt{2}<t\\le 1$ 和 $0\\le\\theta\\le\\pi/2$。令 $\\mathbf x,\\mathbf y,\\mathbf z$ 为 $\\mathbb{R}^3$ 的标准坐标轴，考虑两对可观测量\n$$\nA=(A^{\\mathbf x},A^{\\mathbf y}),\\qquad\nB_t(\\theta)=\\bigl(A^{t\\mathbf x},A^{t(\\mathbf y\\cos\\theta+\\mathbf z\\sin\\theta)}\\bigr).\n$$\n\n图四白区中的参数须位于蓝区之外，即满足\n$$\n\\cos\\theta < \\frac{1}{t}-1+\\sqrt{2-\\frac{1}{t^2}}.\n$$\n且中心平面态集无法给出反例。令 $n=(n_x,n_y,n_z)$ 为经过布洛赫球球心的平面的单位法向量，并设 $d(n)=1-n_y^2-n_z^2$。后一个条件是对每个这样的单位法向量都有\n$$\n\\frac{2}{n_y^2+1}-1\\le d(n)\n\\quad\\Longrightarrow\\quad\n\\frac{2}{t^2(n_y\\cos\\theta+n_z\\sin\\theta)^2+1}-\\frac{1}{t^2}\\le d(n).\n$$\n两个非严格不等式分别表示 $A$ 和 $B_t(\\theta)$ 在相应中心布洛赫圆盘的态集上相容。\n\n猜想断言，对白区内每组参数都有 $B_t(\\theta)\\preceq_{\\mathrm{inc}} A$。完整地说，对量子比特态的任意集合 $S_0$，若 $A$ 在 $S_0$ 上相容，则 $B_t(\\theta)$ 在同一态集上相容。",
+          "title": "图四白区中互无偏量子比特可观测量的操作排序猜想",
+          "value": "证明该猜想即可说明，对这族互无偏量子比特可观测量，中心平面态集的检验足以判定整个参数域上的操作排序。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Kensei Torii",
+          "Ryo Takakura",
+          "Ryotaro Imamura"
+        ],
+        "locator": "Section Four, subsection B, page twelve, the conjecture in the right column following the discussion of Figure Four. The parameter range and the blue region criterion are on page eleven, and Table One is on page thirteen.",
+        "path": "README.md",
+        "prior_credit": "The authors established the ordering on the blue region, derived the central plane tests used for the gray region, and reported numerical comparisons at four angles in the white region.",
+        "revision": "7b1ec4f266c46368d4bf789652ac8d51b1f1fbb4",
+        "sha256": "138fcf3842675a810b76b8ae0aaede2afb6fd86e4a7ef9679fba6a41433a78f8"
+      },
+      "state": "preparing",
+      "target_digest": "6c4ece21025b96aaae9eb6cd93fe7270531d6a50b7e024fa29fe84b3062aee10"
+    }
+  }
 }
