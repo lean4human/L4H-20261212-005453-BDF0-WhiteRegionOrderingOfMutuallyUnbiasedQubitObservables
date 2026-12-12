@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The lower sharpness endpoint is excluded. The upper sharpness endpoint and both angular endpoints are tested by the later hypotheses.",
+      "clause": "parameter-domain",
+      "conclusion": "Every pair of parameters passing these bounds and the two white-region conditions must satisfy the final compatibility implication.",
+      "definitions": "The parameter t is the common sharpness of the rotated pair, and theta is its angle in radians.",
+      "dependencies": "The expressions use the real square root and pi from Mathlib. The paper specifies the domain on page eleven.",
+      "hypotheses": "Sharpness is greater than one over the square root of two and at most one. The angle is between zero and half pi.",
+      "nonvacuity": "The parameter rectangle has interior, for example sharpness four fifths and angle one quarter pi pass these initial bounds.",
+      "quantifiers": "The statement universally quantifies the two real parameters before the remaining hypotheses.",
+      "scope_and_credit": "The domain is the one fixed by Torii, Takakura and Imamura for the mutually unbiased family in Section Four subsection B.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At angle zero the rotated second axis is the second coordinate axis, and at half pi it is the third.",
+      "clause": "observable-pairs",
+      "conclusion": "The two definitions identify the sharp pair in the premise and the rotated pair in the conclusion of the final implication.",
+      "definitions": "The sharp pair uses the first and second coordinate axes. The rotated pair scales the first axis and the tilted second axis by the common sharpness.",
+      "dependencies": "The two pair definitions use the same Pauli effect expression and the trigonometric coefficients given on page eleven.",
+      "hypotheses": "The sharp vectors have norm one. The rotated vectors are orthogonal and have norm equal to t in the allowed domain.",
+      "nonvacuity": "The standard axes give the sharp pair, and all permitted sharpness values produce valid binary effects in the rotated pair.",
+      "quantifiers": "For each real parameter pair there are two specified observables per pair, with both binary outcomes.",
+      "scope_and_credit": "These are the specific observable pairs selected by the authors in Section Four subsection B.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Norm one gives sharp observables. State positivity includes rank-one density matrices, with trace one fixing normalization.",
+      "clause": "states-and-effects",
+      "conclusion": "The effect is one half of the sum of the identity and the signed Pauli expansion.",
+      "definitions": "The Pauli expansion has diagonal entries z and negative z, and off-diagonal entries x minus imaginary y and x plus imaginary y.",
+      "dependencies": "Mathlib supplies trace, complex matrix positivity, and the imaginary unit. Equation Three gives the factor and Pauli expansion.",
+      "hypotheses": "The paper uses Bloch vectors of norm at most one. This follows from the unit axes and allowed sharpness in the fixed pairs.",
+      "nonvacuity": "The maximally mixed state belongs to the density subtype, and the binary indices represent both outcome signs.",
+      "quantifiers": "States range over positive semidefinite matrices of trace one. Each of the two outcomes is assigned its sign.",
+      "scope_and_credit": "These are the ordinary qubit states and unbiased-observable effects of pages two and three of the paper.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero effects are allowed. The sum includes the equal and the mixed outcome pairs exactly once each.",
+      "clause": "joint-povm",
+      "conclusion": "The chosen joint measurement supplies the marginals subject to the Born probability conditions on the selected state set.",
+      "definitions": "The joint measurement is a four-entry table of effects. Both observables have two outcomes.",
+      "dependencies": "The matrix equality implements the normalization in Example One. Definition Two restricts the subsequent marginal equalities.",
+      "hypotheses": "Every joint effect is positive semidefinite and the sum over the four possible outcome pairs is the identity.",
+      "nonvacuity": "Four copies of one quarter of the identity form a valid joint measurement for the empty state set.",
+      "quantifiers": "Each compatibility assertion chooses one joint measurement and requires positivity at every pair of outcomes.",
+      "scope_and_credit": "The paper’s joint-observable definition is specialized to pairs of binary observables on a common qubit state set.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The conditions include pure states and both outcomes. The empty set imposes no matching conditions.",
+      "clause": "born-marginals",
+      "conclusion": "For each condition the trace of the state times the marginal equals the trace of the state times the original effect.",
+      "definitions": "The first marginal keeps the first outcome index fixed. The second marginal keeps the second outcome index fixed.",
+      "dependencies": "Linearity of matrix trace makes summing effects equivalent to summing probabilities in Example One and Equation Six.",
+      "hypotheses": "State membership restricts the probability matching. The already chosen effects satisfy joint positivity and normalization.",
+      "nonvacuity": "On a singleton a joint probability distribution with the desired marginal probabilities gives joint effects proportional to the identity.",
+      "quantifiers": "The equalities hold for every density matrix in the chosen set, for both observable indices, and for both outcomes.",
+      "scope_and_credit": "The clause instantiates Torii, Takakura and Imamura’s Definition Two with the marginals of Example One.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A parameter pair at threshold equality is blue. The sharpness domain keeps the denominator positive and the radical defined.",
+      "clause": "blue-complement",
+      "conclusion": "Only parameter pairs outside the blue region contribute to the universal conjecture about the white region.",
+      "definitions": "The threshold is one over t minus one plus the square root of two minus one over t squared.",
+      "dependencies": "The paper derives the blue criterion from Proposition One and Equation Twenty-eight. Proposition Two covers the zero angle here.",
+      "hypotheses": "The cosine strictly below the given threshold is the complement of the blue inequality on page eleven.",
+      "nonvacuity": "The threshold approaches the square root of two minus one near the lower limit. A cosine of one third is below it there.",
+      "quantifiers": "The strict inequality is applied to every real parameter pair that meets the preceding domain bounds.",
+      "scope_and_credit": "The authored blue criterion on page eleven locates the already established ordering in Figure Four.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Both inequalities count equality as compatibility. Opposite unit normals define the same disk with the same squared quantities.",
+      "clause": "central-disks",
+      "conclusion": "The rotated pair’s weak compatibility inequality is the complement of Equation Thirty. The implication excludes every central-disk counterexample.",
+      "definitions": "The expression d equals the square of the first component on the unit sphere. The tilt is the rotated second component of the normal.",
+      "dependencies": "Equations Ten and Eleven define the disks and the projection criterion. Equations Twenty-nine and Thirty specialize the incompatibility tests.",
+      "hypotheses": "The sharp pair’s weak compatibility inequality is the complement of the strict incompatibility test in Equation Twenty-nine.",
+      "nonvacuity": "The second coordinate unit vector satisfies the sharp compatibility premise at equality, so that premise is attainable.",
+      "quantifiers": "Every real triple of squared length one represents a normal to a central Bloch disk and is tested by the implication.",
+      "scope_and_credit": "Figure Four depicts the authors’ gray-region tests on a grid. The universal condition expresses the continuous criterion in its caption.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The final state-set quantifier includes empty sets, singletons and arbitrary state sets, including those off the center.",
+      "clause": "universal-order",
+      "conclusion": "The rotated pair must admit a joint measurement on the same set. This existential witness is quantified independently.",
+      "definitions": "Definition Four gives the direction from compatibility of the sharp pair to compatibility of the rotated pair.",
+      "dependencies": "Definition Four determines the implication direction. The numerical comparisons and Table One report evidence for instances.",
+      "hypotheses": "The two white-region conditions are in force and the premise requires sharp-pair compatibility on the chosen set.",
+      "nonvacuity": "White-region parameters exist by the limit argument in the review scope. The empty set and singleton sets make the sharp premise attainable.",
+      "quantifiers": "The conclusion universally quantifies all qubit state sets after the parameter requirements and central test.",
+      "scope_and_credit": "The conjecture is the sentence beginning Moreover, we conjecture, on page twelve, right column, in the authors’ January revision.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c4620151d0a4b341a51a6a463cb87a93ffb3c1cc89e23e2b197adcb90d4d8f21",
+  "repository": "lean4human/L4H-20261212-005453-BDF0-WhiteRegionOrderingOfMutuallyUnbiasedQubitObservables",
+  "reviewer_operation": "site-review-c2AFPKnFMDxhRn42nK6vsNE6yzaQzJ_Wc_OvkZqv_ZY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen statement covers the explicit conjecture in the right column of page twelve. The anchored clauses account for both fixed pairs, all parameter bounds, the strict complement of blue, and the absence of a counterexample on every central disk. The state and effect definitions cover positive semidefiniteness, joint measurement normalization and all Born marginals. The conclusion preserves the quantifier over arbitrary state sets and the direction of Definition Four. The continuous central-plane interpretation follows Equations Twenty-nine and Thirty and the Figure Four caption.",
+  "source_digest": "138fcf3842675a810b76b8ae0aaede2afb6fd86e4a7ef9679fba6a41433a78f8",
+  "target_id": "proposition"
+}
