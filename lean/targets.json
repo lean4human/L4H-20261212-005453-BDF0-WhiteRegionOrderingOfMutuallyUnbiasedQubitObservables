@@ -24,6 +24,30 @@
           "value": "证明该猜想即可说明，对这族互无偏量子比特可观测量，中心平面态集的检验足以判定整个参数域上的操作排序。"
         }
       },
+      "review": {
+        "boundary_cases": "The lower sharpness bound and the complement of blue are strict. The upper sharpness bound, angular endpoints and both compatibility inequalities are weak, so equality on a central disk counts as compatibility.",
+        "correspondence": {
+          "conclusion": "On each admissible parameter pair and every qubit state set, compatibility of the sharp pair entails compatibility of the rotated pair on that same set.",
+          "correspondence": "The two binary indices enumerate the observables and outcomes. Each use of compatibility binds its own joint measurement. The unit-normal equation and the two weak inequalities express the continuous central-disk criterion.",
+          "definitions": "Page two defines states and joint observables. Page three Equation Three and Definition Two give unbiased effects and restricted compatibility. Page five Definition Four gives the ordering in terms of compatibility on the same state set.",
+          "hypotheses": "Page eleven fixes the real parameter interval and the blue criterion. The Figure Four caption and page twelve Equations Twenty-nine and Thirty identify gray by a central-disk counterexample. The Lean hypothesis uses the absence of such a counterexample for every unit normal.",
+          "reviewer": "site-review-c2AFPKnFMDxhRn42nK6vsNE6yzaQzJ_Wc_OvkZqv_ZY",
+          "scope": "The frozen proposition is the white-region conjecture in Section Four subsection B. The earlier outside-blue existence question and the Section Five rigidity generalization are separate statements in the paper.",
+          "source_statement": "The last paragraph in the right column of page twelve, Section Four subsection B, explicitly conjectures the ordering for all parameter pairs in the white region of Figure Four."
+        },
+        "dependencies": "The interpretation uses the paper’s definitions and projection criterion. Equations Twenty-nine and Thirty give the specialized central tests. The frozen Lean file imports Mathlib and defines its own state, effect and compatibility expressions.",
+        "domains": "The parameters and unit normals are real. The qubit state sets are arbitrary subsets of the positive semidefinite complex two by two matrices of trace one. Both outcomes of each observable are included.",
+        "evidence": {
+          "audit_sha256": "c6d2f2447d25360c0fdeba0969cebc28515cfb37f72c18f864bb75aa5cb781ee",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c4620151d0a4b341a51a6a463cb87a93ffb3c1cc89e23e2b197adcb90d4d8f21"
+        },
+        "nonvacuity": "At the lower sharpness limit, fix an angle whose cosine is one third. Sharp-compatible unit normals form a nonempty compact set. The rotated test is strict on it because equality at this limit needs both the first normal coordinate and the rotated component to vanish, whereas a sharp-compatible normal with first coordinate zero is a signed second axis. Continuity preserves the test and the strict blue-complement inequality just above the limit.",
+        "preparer": "site-publication-7b1ec4f266c46368d4bf789652ac8d51b1f1fbb4",
+        "reviewer": "site-review-c2AFPKnFMDxhRn42nK6vsNE6yzaQzJ_Wc_OvkZqv_ZY",
+        "source_sha256": "138fcf3842675a810b76b8ae0aaede2afb6fd86e4a7ef9679fba6a41433a78f8",
+        "target_digest": "6c4ece21025b96aaae9eb6cd93fe7270531d6a50b7e024fa29fe84b3062aee10"
+      },
       "source": {
         "authors": [
           "Kensei Torii",
@@ -36,7 +60,7 @@
         "revision": "7b1ec4f266c46368d4bf789652ac8d51b1f1fbb4",
         "sha256": "138fcf3842675a810b76b8ae0aaede2afb6fd86e4a7ef9679fba6a41433a78f8"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "6c4ece21025b96aaae9eb6cd93fe7270531d6a50b7e024fa29fe84b3062aee10"
     }
   }
